@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rawdah Visit | Nusuk Green</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="details-hero">
+<a href="packages.html" class="back-btn">← Back</a>
+    <div class="details-overlay"></div>
+
+    <div class="details-content">
+
+        <h1>2) Rawdah Visit (3 أيام) 🕌</h1>
+
+        <p>الفكرة: روحانية + تنقل أخضر في المدينة</p>
+
+    </div>
+
+</section>
+
+    <section class="details-section">
+        <div class="details-grid">
+            <div class="details-info">
+                <h2>Package Information</h2>
+                <p>
+                    زيارة روحانية للروضة الشريفة مع التركيز على جولات المشي التراثية
+                    واستخدام وسائل نقل كهربائية داخل المدينة المنورة.
+                </p>
+                <ul class="details-list">
+                    <li>🕌 تصريح زيارة الروضة</li>
+                    <li>🚶 جولات مشي تراثية</li>
+                    <li>🚌 باصات كهربائية صديقة للبيئة</li>
+                    <li>🏨 فنادق قريبة من المسجد النبوي</li>
+                </ul>
+            </div>
+            <div class="details-image">
+                <img src="images/package.jpg" alt="Rawdah Visit">
+            </div>
+        </div>
+    </section>
+
+    <section class="timeline-section">
+        <h2>Journey Timeline 🌙</h2>
+        <div class="timeline">
+            <div class="timeline-box">
+                <h3>Day 1</h3>
+                <p><strong>🕌 زيارة المسجد النبوي + دخول الروضة</strong></p>
+            </div>
+            <div class="timeline-box">
+                <h3>Day 2</h3>
+                <p><strong>🚶 جولات مشي تاريخية</strong></p>
+            </div>
+            <div class="timeline-box">
+                <h3>Day 3</h3>
+                <p><strong>🌿 زيارة قباء + أنشطة هادئة بيئية</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="price-section">
+        <h2>Package Price</h2>
+        <p class="price">950 SAR</p>
+        <a href="booking.html"><button class="book-btn">Book Your Journey</button></a>
+    </section>
+
+    <script>
+
+const toggle = document.getElementById("darkToggle");
+
+/* load mode */
+if(localStorage.getItem("mode") === "dark"){
+    document.body.classList.add("dark");
+}
+
+/* button */
+if(toggle){
+
+    toggle.addEventListener("click", () => {
+
+        document.body.classList.toggle("dark");
+
+        if(document.body.classList.contains("dark")){
+            localStorage.setItem("mode", "dark");
+        }
+        else{
+            localStorage.setItem("mode", "light");
+        }
+
+    });
+
+}
+
+</script>
+<!--<button id="darkToggle" class="dark-btn">◓</button>-->
+</body>
+</html>

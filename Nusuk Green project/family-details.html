@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Trip | Nusuk Green</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="details-hero">
+        <div class="details-overlay"></div>
+        <div class="details-content">
+            <h1>5) Family Trip (5 أيام) 👨‍👩‍👧</h1>
+            <p>الفكرة: عائلة + أنشطة خفيفة + وعي بيئي للأطفال</p>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <a href="packages.html" class="back-btn">← Back</a>
+        <div class="details-grid">
+            <div class="details-info">
+                <h2>Package Information</h2>
+                <p>باقة عائلية متكاملة تهدف لتعليم الأطفال قيم الاستدامة من خلال أنشطة تفاعلية في رحاب مكة والمدينة.</p>
+                <ul class="details-list">
+                    <li>🏨 فندق عائلي صديق للبيئة</li>
+                    <li>🎨 ورش عمل "المعتمر الصغير" البيئية</li>
+                    <li>👨‍👩‍👧 جولات سياحية تناسب الأطفال</li>
+                    <li>🍽️ وجبات عضوية صحية</li>
+                </ul>
+            </div>
+            <div class="details-image">
+                <img src="images/package5.jpg" alt="Family Eco Trip">
+            </div>
+        </div>
+    </section>
+
+    <section class="timeline-section">
+        <h2>Journey Timeline 🌙</h2>
+        <div class="timeline">
+            <div class="timeline-box"><h3>Day 1</h3><p>👨‍👩‍👧 وصول + فندق عائلي</p></div>
+            <div class="timeline-box"><h3>Day 2</h3><p>🌿 أنشطة أطفال بيئية</p></div>
+            <div class="timeline-box"><h3>Day 3</h3><p>🕌 زيارة مكة / مسجد</p></div>
+            <div class="timeline-box"><h3>Day 4</h3><p>🚶 جولات طبيعية</p></div>
+            <div class="timeline-box"><h3>Day 5</h3><p>🍃 فعاليات خفيفة + مغادرة</p></div>
+        </div>
+    </section>
+
+    <section class="price-section">
+        <h2>Package Price</h2>
+        <p class="price">3200 SAR</p>
+        <a href="booking.html"><button class="book-btn">Book Your Journey</button></a>
+    </section>
+
+    <script>
+
+const toggle = document.getElementById("darkToggle");
+
+/* load mode */
+if(localStorage.getItem("mode") === "dark"){
+    document.body.classList.add("dark");
+}
+
+/* button */
+if(toggle){
+
+    toggle.addEventListener("click", () => {
+
+        document.body.classList.toggle("dark");
+
+        if(document.body.classList.contains("dark")){
+            localStorage.setItem("mode", "dark");
+        }
+        else{
+            localStorage.setItem("mode", "light");
+        }
+
+    });
+
+}
+
+</script>
+<!--<button id="darkToggle" class="dark-btn">◓</button>-->
+</body>
+</html>

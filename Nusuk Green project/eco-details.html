@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Umrah Package | Nusuk Green</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="details-hero">
+        <a href="packages.html" class="back-btn">← Back</a>
+        <div class="details-overlay"></div>
+        <div class="details-content">
+            <h1>1) Eco Umrah (3 أيام) 🕋</h1>
+            <p>
+                الفكرة: تقليل التلوث + تنقل نظيف + عبادة
+            </p>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <div class="details-grid">
+            <div class="details-info">
+                <h2>Package Information</h2>
+                <p>
+                    تعتمد هذه الباقة على تقليل الانبعاثات وتوفير تجربة عبادة مستدامة
+                    عبر وسائل نقل صديقة للبيئة وإقامة في فنادق معتمدة بيئياً.
+                </p>
+                <ul class="details-list">
+                    <li>🚄 قطار الحرمين الكهربائي</li>
+                    <li>🏨 فندق معتمد بيئياً</li>
+                    <li>♻️ أدوات مستدامة ومعاد تدويرها</li>
+                    <li>🌿 جولات مشي توعوية</li>
+                </ul>
+            </div>
+            <div class="details-image">
+                <img src="./images/package1.jpg" alt="Eco Umrah">
+            </div>
+        </div>
+    </section>
+
+    <section class="timeline-section">
+        <h2>Journey Timeline 🌙</h2>
+        <div class="timeline">
+            <div class="timeline-box">
+                <h3>Day 1</h3>
+                <p><strong>🕋 وصول + أداء العمرة + فندق صديق للبيئة</strong></p>
+            </div>
+            <div class="timeline-box">
+                <h3>Day 2</h3>
+                <p><strong>🚅 تنقل بالقطار + جولات مشي حول الحرم</strong></p>
+            </div>
+            <div class="timeline-box">
+                <h3>Day 3</h3>
+                <p><strong>🌿 زيارة أماكن قريبة + جلسة توعوية بيئية</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="price-section">
+        <h2>Package Price</h2>
+        <p class="price">1200 SAR</p> <a href="booking.html"><button class="book-btn">Book Your Journey</button></a>
+    </section>
+
+    <script>
+
+const toggle = document.getElementById("darkToggle");
+
+/* load mode */
+if(localStorage.getItem("mode") === "dark"){
+    document.body.classList.add("dark");
+}
+
+/* button */
+if(toggle){
+
+    toggle.addEventListener("click", () => {
+
+        document.body.classList.toggle("dark");
+
+        if(document.body.classList.contains("dark")){
+            localStorage.setItem("mode", "dark");
+        }
+        else{
+            localStorage.setItem("mode", "light");
+        }
+
+    });
+
+}
+
+</script>
+<!--<button id="darkToggle" class="dark-btn">◓</button>-->
+    </body>
+</html>
